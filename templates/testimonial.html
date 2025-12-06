@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+ <!-- Header -->
+  <header class="text-center text-white d-flex align-items-center justify-content-center" 
+          style="height: 300px; background-color: black;">
+    <h1 class="fw-bold">What Our Clients Say</h1>
+  </header>
+<!-- TESTIMONIALS GRID -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Testimonial 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <img src="{% static 'img/ayush.jpg' %}" alt="Client" class="rounded-circle mb-3"
+                 style="width:100px; height:100px; object-fit:cover;">
+            <h5 class="fw-bold">Ayush Shrestha</h5>
+            <p class="text-muted">Co-Founder, TechCorp</p>
+            <p>“AI-Solution helped us automate our onboarding process, saving weeks of manual work!”</p>
+            <div class="text-warning fs-5">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <img src="{% static 'img/yogesh.jpg' %}" alt="Client" class="rounded-circle mb-3"
+                 style="width:100px; height:100px; object-fit:cover;">
+            <h5 class="fw-bold">Yogesh Karki</h5>
+            <p class="text-muted">CEO, NextWave Tech</p>
+            <p>“Exceptional service and a very reliable support team.”</p>
+            <div class="text-warning fs-5">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <img src="{% static 'img/norgyal.jpg' %}" alt="Client" class="rounded-circle mb-3"
+                 style="width:100px; height:100px; object-fit:cover;">
+            <h5 class="fw-bold">Norgyal Bhutiya</h5>
+            <p class="text-muted">BOD, PeopleFirst Inc.</p>
+            <p>“Helped our HR department with automated AI responses. Huge time saver!”</p>
+            <div class="text-warning fs-5">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <img src="{% static 'img/ceo2.jpeg' %}" alt="Client" class="rounded-circle mb-3"
+                 style="width:100px; height:100px; object-fit:cover;">
+            <h5 class="fw-bold">Sarah Johnson</h5>
+            <p class="text-muted">HR Head, GlobalWorks</p>
+            <p>“Their AI-powered recruitment tools reduced hiring time by 40%.”</p>
+            <div class="text-warning fs-5">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 5 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <img src="{% static 'img/ceo3.jpg' %}" alt="Client" class="rounded-circle mb-3"
+                 style="width:100px; height:100px; object-fit:cover;">
+            <h5 class="fw-bold">Sakuntala Devi</h5>
+            <p class="text-muted">CTO, BrightTech</p>
+            <p>“AI-Solution gave us real-time insights that boosted our decision-making.”</p>
+            <div class="text-warning fs-5">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 6 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body text-center">
+            <img src="{% static 'img/ceo4.jpg' %}" alt="Client" class="rounded-circle mb-3"
+                 style="width:100px; height:100px; object-fit:cover;">
+            <h5 class="fw-bold">Akash Gupta Shah</h5>
+            <p class="text-muted">Manager, InnovateX</p>
+            <p>“We were able to scale our operations smoothly with their automation solutions.”</p>
+            <div class="text-warning fs-5">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="text-center py-5" style="background:#f8f9fa;">
+  <h4>Want to share your experience with us?</h4>
+  <p class="mb-3">We value every client’s story and feedback </p>
+  <a href="{% url 'contact_form' %}" class="btn btn-dark">Leave Your Feedback</a>
+</section>
+
+{% endblock content %}

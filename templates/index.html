@@ -1,0 +1,259 @@
+
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<!-- <div class="container">
+    <h1>Welcome</h1>
+    <a href="{% url 'contact_list' %}">Contact_response</a>
+    <a href="{% url 'contact_form' %}">Contact us</a>
+</div> -->
+<section class="hero d-flex align-items-center" 
+         style="min-height: calc(100vh - 80px); background-color: #ffffff;">
+  <div class="container">
+    <div class="row align-items-center gx-5">
+
+      <!-- Text Section -->
+      <div class="col-lg-6 mb-5 mb-lg-0 px-4">
+        <h1 class="display-3 fw-bold">Revolutionizing Work with AI-Powered Solutions</h1>
+        <p class="lead mt-4" style="font-size: 1.6rem; line-height: 1.8;">
+          Empowering industries through intelligent automation, rapid prototyping, and enhanced employee experiences.
+        </p>
+        <div class="mt-4">
+          <a href="#" class="btn btn-dark btn-lg me-3">Explore Our Solutions</a>
+          <a href="{% url 'contact_form' %}" class="btn btn-outline-dark btn-lg">Contact Us</a>
+        </div>
+      </div>
+
+      <!-- Image Section -->
+      <div class="col-lg-6 text-center px-4">
+        <img src="{% static 'img/side_img.webp' %}" alt="AI Solution" 
+             class="img-fluid w-100" 
+             style="max-width: 95%; height: auto;">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- About Section -->
+  <section class="d-flex align-items-center" style="background-color: black; min-height: 60vh;">
+  <div class="container text-center">
+    <h2 class="section-title" style="color: white;">About AI-Solution</h2>
+    <p style="color: white;">
+      AI-Solution is a Sunderland-based AI startup dedicated to transforming how businesses operate.
+      We provide intelligent software solutions that enhance the digital employee experience,
+      streamline engineering processes, and promote global impact.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Services Section --><!-- Our Solutions Section -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-4 fw-bold">Our Solutions</h2>
+    <p class="mb-5 text-muted">Revolutionizing businesses with smart, AI-powered tools tailored for innovation and efficiency.</p>
+
+    <div class="row g-4">
+      <!-- Solution 1 -->
+      <div class="col-md-4">
+        <div class="card border-0 h-100" style="box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15), -4px 4px 10px rgba(0, 0, 0, 0.15);">
+          <div class="card-body">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" alt="Digital Employee" class="mb-3" width="70">
+            <h5 class="card-title fw-bold">Digital Employee Experience</h5>
+            <p style="text-align: left;" class="card-text">AI models and automation speed up design, analysis, and decision-making by making business processes smarter and more efficient. In design, AI generates ideas and tests prototypes. For analysis, it processes data in real-time, uncovering insights that humans might miss. In decision-making, AI provides data-driven suggestions, reducing time and risk by simulating outcomes. This approach enhances productivity, reduces errors, and helps businesses stay competitive by transforming workflows into dynamic, intelligent systems that scale with organizational needs.
+
+</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Solution 2 -->
+      <div class="col-md-4">
+        <div class="card border-0 h-100" style="box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15), -4px 4px 10px rgba(0, 0, 0, 0.15);">
+          <div class="card-body">
+            <img src="https://cdn-icons-png.flaticon.com/512/236/236831.png" alt="AI Engineering" class="mb-3" width="70">
+            <h5 class="card-title fw-bold">AI in Engineering</h5>
+            <p style="text-align: left;" class="card-text">AI models and automation streamline business processes like design, analysis, and decision-making. During the design phase, AI speeds up idea generation and prototype testing. In analysis, it quickly processes large amounts of data, uncovering patterns and insights that would take longer for humans to find. For decision-making, AI offers data-driven suggestions and simulates different outcomes to reduce risk and decision time. This integration of AI helps businesses become more efficient, accurate, and adaptable in a rapidly changing environment.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Solution 3 -->
+      <div class="col-md-4">
+        <div class="card border-0 h-100" style="box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15), -4px 4px 10px rgba(0, 0, 0, 0.15);">
+          <div class="card-body">
+            <img src="https://cdn-icons-png.flaticon.com/512/860/860814.png" alt="Global Impact" class="mb-3" width="70">
+            <h5 class="card-title fw-bold">Global Impact & Innovation</h5>
+            <p style="text-align: left;" class="card-text">Sustainable innovation can be driven by using AI in ways that address real-world challenges while upholding ethical and inclusive practices. Ethical AI ensures fairness, transparency, and respect for privacy, while inclusive strategies make sure that AI benefits all communities. By focusing on these principles, businesses can innovate responsibly, creating solutions that drive progress without compromising social or environmental values. This approach ensures that AI contributes positively to both business success and societal well-being, fostering long-term, impactful change.
+
+</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <!-- Why Choose Us -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Why Choose Us</h2>
+    <div class="row justify-content-center gy-4">
+
+      <!-- Box 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center">
+          <div class="card-body">
+            <h5 class="card-title"> Fast & Scalable Solutions</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center">
+          <div class="card-body">
+            <h5 class="card-title"> Affordable AI Integration</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 3 (centered) -->
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm border-0 text-center">
+          <div class="card-body">
+            <h5 class="card-title"> Trusted by Multiple Industries</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 4 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center">
+          <div class="card-body">
+            <h5 class="card-title"> No Login Required for Contacting</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 5 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center">
+          <div class="card-body">
+            <h5 class="card-title"> Global Impact Focus</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Testimonials -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Client Feedback</h2>
+
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Testimonial 1 -->
+        <div class="carousel-item active text-center">
+           <!-- Centered Image -->
+ 
+          <img src="{% static 'img/ayush.jpg' %}" alt="Client Photo"
+       class="mx-auto d-block" style="width: 200px; height: 200px; object-fit: cover; border-radius: 0;">      <blockquote class="blockquote">
+            <p>“AI-Solution helped us automate our onboarding process, saving weeks of manual work!”</p>
+            <footer class="blockquote-footer">CO-Founder, TechCorp</footer>
+          </blockquote>
+          <div class="text-warning fs-5">★★★★★</div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="carousel-item text-center">
+          <img src="{% static 'img/yogesh.jpg' %}" alt="Client Photo"
+       class="mx-auto d-block" style="width: 200px; height: 200px; object-fit: cover; border-radius: 0;">
+         
+          <blockquote class="blockquote">
+            <p>“Exceptional service and very reliable support team.”</p>
+            <footer class="blockquote-footer">CEO, NextWave Tech</footer>
+          </blockquote>
+          <div class="text-warning fs-5">★★★★★</div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="carousel-item text-center">
+          <img src="{% static 'img/norgyal.jpg' %}" alt="Client Photo"
+       class="mx-auto d-block" style="width: 200px; height: 200px; object-fit: cover; border-radius: 0;">
+       
+          <blockquote class="blockquote">
+            <p>“Helped our HR department with automated AI responses. Huge time saver!”</p>
+            <footer class="blockquote-footer">BOD, PeopleFirst Inc.</footer>
+          </blockquote>
+          <div class="text-warning fs-5">★★★★☆</div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Recognized by the Best Section -->
+<section class="py-5" style="background-color:#ffffff;">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Content -->
+      <div class="col-md-6 mb-4 mb-md-0">
+        <h2 class="fw-bold mb-3">Recognized by the Best</h2>
+        <p class="text-muted">
+          AI Solutions has been recognized and trusted by leading companies around the globe. 
+          Our commitment to innovation and excellence has helped businesses achieve 
+          efficiency and growth through intelligent automation.
+        </p>
+      </div>
+
+      <!-- Right Logos -->
+      <div class="col-md-6">
+        <div class="row g-3 text-center">
+          <div class="col-6 col-md-4">
+            <img src="{% static 'img/logo11.jpg' %}" class="img-fluid" alt="Company Logo 1">
+          </div>
+          <div class="col-6 col-md-4">
+            <img src="{% static 'img/logo25.webp' %}" class="img-fluid" alt="Company Logo 2">
+          </div>
+          <div class="col-6 col-md-4">
+            <img src="{% static 'img/logo44.png' %}" class="img-fluid" alt="Company Logo 3">
+          </div>
+          <div class="col-6 col-md-4">
+            <img src="{% static 'img/logo123.webp' %}" class="img-fluid" alt="Company Logo 4">
+          </div>
+          <div class="col-6 col-md-4">
+            <img src="{% static 'img/logo1234.jpg' %}" class="img-fluid" alt="Company Logo 5">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+ 
+
+
+
+{% endblock content %}

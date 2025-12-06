@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-5">
+  <h1 class="mb-3 fw-bold">Hello Admin 👋</h1>
+  <h4 class="mb-4">List of Responses:</h4>
+
+  {% if lists %}
+    <div class="table-responsive shadow-sm rounded-3">
+      <table class="table table-bordered table-hover align-middle">
+        <thead class="table-dark text-center">
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone Number</th>
+            <th>Company Name</th>
+            <th>Country</th>
+            <th>Job Title</th>
+            <th>Job Details</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for list in lists %}
+          <tr>
+            <td class="text-center">{{ forloop.counter }}</td>
+            <td>{{ list.name }}</td>
+            <td>{{ list.email }}</td>
+            <td>{{ list.phone_number }}</td>
+            <td>{{ list.company_name }}</td>
+            <td>{{ list.country }}</td>
+            <td>{{ list.job_title }}</td>
+            <td>{{ list.job_details }}</td>
+            <td class="text-center">
+              <a href="{% url 'contact_delete' list.id %}" class="btn btn-sm btn-danger"
+                 onclick="return confirm('Are you sure you want to delete this record?');">
+                 Delete
+              </a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <div class="alert alert-info mt-4">No responses found.</div>
+  {% endif %}
+</div>
+{% endblock content %}

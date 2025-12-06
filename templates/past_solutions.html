@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<!-- Header Section -->
+<section class="text-center py-5 bg-white text-dark">
+  <div class="container">
+    <h2 class="fw-bold display-5 mb-3">Our Past Solutions</h2>
+    <p class="lead">
+      Discover how AI-Solution has helped businesses innovate, automate,
+      and achieve measurable results through intelligent AI applications.
+    </p>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="{% static 'img/ps1.jpg' %}" class="card-img-top" alt="AI Chatbot Project">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">AI Chatbot for Customer Service</h5>
+            <p class="card-text">
+              Built an intelligent chatbot that reduced response time by 70%,
+              improving customer experience and engagement.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+     <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="{% static 'img/ps2.webp' %}" class="card-img-top" alt="AI Healthcare Assistant">
+            <div class="card-body">
+              <h5 class="card-title">AI Healthcare Assistant</h5>
+              <p class="card-text" style="color:#000;">
+                Designed an AI assistant to support doctors in diagnostics, 
+                improving patient outcomes and accuracy.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="{% static 'img/ps3.jpg' %}" class="card-img-top" alt="AI Analytics Dashboard">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">AI Analytics Dashboard</h5>
+            <p class="card-text">
+              Designed a real-time dashboard using AI insights to drive
+              smarter, data-driven decision-making for businesses.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5 text-center bg-dark text-white">
+  <div class="container">
+    <h3 class="fw-bold mb-3">Let’s Build the Future Together</h3>
+    <p class="mb-4">Partner with AI-Solution to create your next AI-powered innovation.</p>
+    <a href="{% url 'contact_form' %}" class="btn btn-light btn-lg px-4">Contact Us</a>
+  </div>
+</section>
+{% endblock content %}
