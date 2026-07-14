@@ -5,6 +5,75 @@
   <h1 class="mb-3 fw-bold">Hello Admin 👋</h1>
   <h4 class="mb-4">List of Responses:</h4>
 
+<form method="GET" class="mb-4">
+
+    <div class="input-group">
+
+        <input
+            type="text"
+            class="form-control"
+            name="q"
+            placeholder="Search by name, email, company..."
+            value="{{ query|default:'' }}"
+        >
+
+        <button class="btn btn-primary">
+
+            Search
+
+        </button>
+
+    </div>
+
+</form>
+<form method="GET" class="row g-3 mb-4">
+
+    <div class="col-md-4">
+        <input
+            type="text"
+            name="q"
+            class="form-control"
+            placeholder="Search..."
+            value="{{ query|default:'' }}">
+    </div>
+
+    <div class="col-md-3">
+        <select name="country" class="form-select">
+
+            <option value="">All Countries</option>
+
+            {% for c in countries %}
+                <option value="{{ c }}"
+                    {% if c == country %}selected{% endif %}>
+                    {{ c }}
+                </option>
+            {% endfor %}
+
+        </select>
+    </div>
+
+    <div class="col-md-3">
+        <select name="company" class="form-select">
+
+            <option value="">All Companies</option>
+
+            {% for comp in companies %}
+                <option value="{{ comp }}"
+                    {% if comp == company %}selected{% endif %}>
+                    {{ comp }}
+                </option>
+            {% endfor %}
+
+        </select>
+    </div>
+
+    <div class="col-md-2">
+        <button class="btn btn-primary w-100">
+            Apply
+        </button>
+    </div>
+
+</form>
   {% if lists %}
     <div class="table-responsive shadow-sm rounded-3">
       <table class="table table-bordered table-hover align-middle">
@@ -47,4 +116,54 @@
     <div class="alert alert-info mt-4">No responses found.</div>
   {% endif %}
 </div>
+<nav class="mt-4">
+
+<ul class="pagination justify-content-center">
+
+{% if page_obj.has_previous %}
+
+<li class="page-item">
+
+<a class="page-link"
+href="?page={{ page_obj.previous_page_number }}{% if query %}&q={{ query }}{% endif %}">
+Previous
+</a>
+
+</li>
+
+{% endif %}
+
+<li class="page-item active">
+
+<span class="page-link">
+
+Page {{ page_obj.number }}
+
+of
+
+{{ page_obj.paginator.num_pages }}
+
+</span>
+
+</li>
+
+{% if page_obj.has_next %}
+
+<li class="page-item">
+
+<a class="page-link"
+href="?page={{ page_obj.next_page_number }}{% if query %}&q={{ query }}{% endif %}">
+Next
+</a>
+
+</li>
+
+{% endif %}
+
+</ul>
+
+</nav>
+<a href="{% url 'export_csv' %}" class="btn btn-success mb-3">
+    📥 Export to CSV
+</a>
 {% endblock content %}

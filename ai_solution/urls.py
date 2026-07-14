@@ -11,7 +11,10 @@ urlpatterns = [
     path("testimonial/", views.testimonial, name="testimonial"),
     path("past_solutions/", views.past_solutions, name="past_solutions"),
     path("contact_delete/<int:id>/", views.contact_delete, name="contact_delete"),   
-      path("custom-admin-login/", views.admin_login_view, name="admin_login"),
-       path('dashboard/', views.admin_dashboard, name='admin_dashboard'),
-
+    path("custom-admin-login/", views.admin_login_view, name="admin_login"),
+    path('dashboard/', views.admin_dashboard, name='admin_dashboard'),
+    path("api/contacts/", views.contact_api, name="contact_api"),
+    path("api/contacts/<int:pk>/", views.contact_detail_api, name="contact_detail_api"),
+    path("export-csv/",views.export_contacts_csv,name="export_csv",
+),
 ]

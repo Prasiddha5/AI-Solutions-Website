@@ -1,0 +1,100 @@
+[
+{
+    "model": "ai_solution.contact",
+    "pk": 1,
+    "fields": {
+        "name": "hari kumar shah",
+        "email": "hari2@gmail.com",
+        "phone_number": "9845036698",
+        "company_name": "f0-soft",
+        "country": "Nepal",
+        "job_title": "UI/UX Desginer",
+        "job_details": "As a UI/UX Designer, I was responsible for designing user-friendly digital experiences across web and mobile platforms. I collaborated closely with cross-functional teams, including product managers, developers, and marketing teams, to translate business goals into intuitive user interfaces.",
+        "submitted_at": "2025-08-01T07:29:20.242Z"
+    }
+},
+{
+    "model": "ai_solution.contact",
+    "pk": 19,
+    "fields": {
+        "name": "rahul shrestha",
+        "email": "rahulshr2@gmail.com",
+        "phone_number": "98658235",
+        "company_name": "ismt",
+        "country": "nepal",
+        "job_title": "project manager",
+        "job_details": "yoo wasaap",
+        "submitted_at": "2025-10-10T15:05:34.926Z"
+    }
+},
+{
+    "model": "ai_solution.contact",
+    "pk": 22,
+    "fields": {
+        "name": "alex tate",
+        "email": "alex2@gmail.com",
+        "phone_number": "9865263568",
+        "company_name": "Amazon",
+        "country": "USA",
+        "job_title": "Project manager",
+        "job_details": "im a project manager working full time on amazon",
+        "submitted_at": "2025-10-12T03:25:30.399Z"
+    }
+},
+{
+    "model": "ai_solution.contact",
+    "pk": 23,
+    "fields": {
+        "name": "harry potter",
+        "email": "harrypotter2@gmail.com",
+        "phone_number": "9865236588",
+        "company_name": "f99soft.co",
+        "country": "nepal",
+        "job_title": "software engineer",
+        "job_details": "i am a software engineer with 3 years of experience",
+        "submitted_at": "2025-10-13T15:19:26.299Z"
+    }
+},
+{
+    "model": "ai_solution.contact",
+    "pk": 24,
+    "fields": {
+        "name": "alexander tatte",
+        "email": "alex77@gmail.com",
+        "phone_number": "985689966",
+        "company_name": "esewa",
+        "country": "nepal",
+        "job_title": "manager",
+        "job_details": "i am the manager at esewa company with 4 years of experience",
+        "submitted_at": "2025-10-13T15:38:22.134Z"
+    }
+},
+{
+    "model": "ai_solution.contact",
+    "pk": 25,
+    "fields": {
+        "name": "ayusha",
+        "email": "ayusha@gmail.com",
+        "phone_number": "9854785555",
+        "company_name": "isson",
+        "country": "goa",
+        "job_title": "ceo",
+        "job_details": "i love my arko ceo his name is prasiddha badhya chuu",
+        "submitted_at": "2026-05-05T16:14:38.123Z"
+    }
+},
+{
+    "model": "ai_solution.contact",
+    "pk": 26,
+    "fields": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "phone_number": "9800000000",
+        "company_name": "OpenAI",
+        "country": "Nepal",
+        "job_title": "Backend Developer",
+        "job_details": "Need a web application.",
+        "submitted_at": "2026-07-13T12:33:02.829Z"
+    }
+}
+]
