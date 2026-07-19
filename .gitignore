@@ -1,29 +1,19 @@
-# AI Solutions Website
+# Virtual environment
+venv/
 
-A corporate website built using Django and Bootstrap.
+# Environment variables and secrets
+.env
 
-## Features
+# Python cache
+__pycache__/
+*.py[cod]
 
-- Home Page
-- About Us
-- Services
-- Past Solutions
-- Gallery
-- Testimonials
-- Contact Us Form
-- Admin Dashboard
-- Customer Inquiry Management
+# Django collected static files
+staticfiles/
 
-## Technologies
+# SQLite database
+db.sqlite3
 
-- Python 3.13
-- Django 5.2
-- Bootstrap
-- SQLite
-
-## Run Locally
-
-```bash
-python manage.py migrate
-python manage.py runserver
-```
+# IDE/editor files
+.vscode/
+.idea/

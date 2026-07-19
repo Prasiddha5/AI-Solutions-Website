@@ -12,6 +12,8 @@ from django.db.models import Q
 from django.core.paginator import Paginator
 import csv
 from django.http import HttpResponse
+from django.core.mail import send_mail
+from django.conf import settings
 
 # Create your views here.
 def contact_list(request):
@@ -58,24 +60,72 @@ def index(request):
         "index.html"
     )
 
-from django.shortcuts import render, redirect
-from django.contrib import messages
-from .forms import ContactForm
 
+
+
+from django.core.mail import send_mail
+from django.conf import settings
 
 def contact_form(request):
     if request.method == "GET":
         form = ContactForm()
         return render(request, "contact_us.html", {"form": form})
-    else:
-        form = ContactForm(request.POST)
-        if form.is_valid():
-            form.save()
-            messages.success(request, "Thank you for your response! Your message has been sent ✅")
-              # ✅ Use redirect instead of returning a string
-        return render(request, "contact_us.html", {"form": form})
 
+    form = ContactForm(request.POST)
 
+    if form.is_valid():
+        contact = form.save()
+
+    # Admin email
+    send_mail(
+        subject="📩 New Contact Form Submission",
+        message=f"""
+A new enquiry has been submitted.
+
+Name: {contact.name}
+Email: {contact.email}
+Company: {contact.company_name}
+Country: {contact.country}
+""",
+        from_email=settings.DEFAULT_FROM_EMAIL,
+        recipient_list=[settings.EMAIL_HOST_USER],
+        fail_silently=False,
+    )
+
+    # Customer confirmation email
+    send_mail(
+        subject="Thank you for contacting AI Solutions",
+        message=f"""
+Dear {contact.name},
+
+Thank you for contacting AI Solutions.
+
+We have successfully received your enquiry.
+
+Our team will carefully review your request and get back to you soon.
+
+Summary of your enquiry:
+
+Name: {contact.name}
+Company: {contact.company_name}
+Country: {contact.country}
+Job Title: {contact.job_title}
+
+Kind regards,
+
+AI Solutions Team
+""",
+        from_email=settings.DEFAULT_FROM_EMAIL,
+        recipient_list=[contact.email],
+        fail_silently=False,
+    )
+
+    messages.success(
+        request,
+        "Thank you! Your enquiry has been sent successfully."
+    )
+
+    return redirect("contact_form")
 def about(request):
     return render(
         request,
